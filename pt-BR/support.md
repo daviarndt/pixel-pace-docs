@@ -26,6 +26,12 @@ O iOS limita a atualização dos widgets. Os widgets do Pixel Pace atualizam mai
 **Como funciona o acompanhamento ao vivo?**
 Inicie pela tela Hoje. Ele mostra seus passos na Tela Bloqueada e na Dynamic Island, atualiza enquanto o app está aberto e quando você toca no botão de atualizar, e termina à meia-noite.
 
+**Por que o acompanhamento ao vivo para depois de algumas horas?**
+O iOS mantém uma Atividade ao Vivo na tela por cerca de 8 horas. O Pixel Pace renova a atividade sempre que você abre o app, então abrir uma vez à tarde mantém o acompanhamento até a meia-noite. Você também pode iniciar de novo pela tela Hoje, pela Central de Controle, pelo botão de Ação ou pela Siri.
+
+**Dá para usar a Siri, Atalhos, a Central de Controle ou o botão de Ação?**
+Sim. Peça à Siri "Quantos passos hoje no Pixel Pace" ou "Iniciar acompanhamento no Pixel Pace". Na Central de Controle ou em Ajustes → Botão de Ação, adicione o controle "Acompanhamento ao vivo" do Pixel Pace.
+
 **Preciso de um Apple Watch?**
 Não. O iPhone conta os passos sozinho. Se você usa um Apple Watch, o Saúde junta os dois e o Pixel Pace mostra esse total.
 

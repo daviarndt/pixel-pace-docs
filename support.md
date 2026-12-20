@@ -26,6 +26,12 @@ iOS limits how often widgets refresh. Pixel Pace widgets update about every 15 m
 **How does live tracking work?**
 Start it from the Today screen. It shows your steps on the Lock Screen and in the Dynamic Island, updates while the app is open and when you tap its refresh button, and ends at midnight.
 
+**Why does live tracking stop after a few hours?**
+iOS keeps a Live Activity on screen for up to about 8 hours. Pixel Pace renews it every time you open the app, so opening it once in the afternoon keeps live tracking going until midnight. You can also start it again from the Today screen, Control Center, the Action button or Siri.
+
+**Can I use Siri, Shortcuts, Control Center or the Action button?**
+Yes. Ask Siri "How many steps today in Pixel Pace" or "Start live tracking in Pixel Pace". In Control Center or Settings → Action Button, add the Pixel Pace "Live tracking" control.
+
 **Do I need an Apple Watch?**
 No. Your iPhone counts steps on its own. If you wear an Apple Watch, Apple Health combines both and Pixel Pace shows that total.
 
