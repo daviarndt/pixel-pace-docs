@@ -35,8 +35,11 @@ Sim. Peça à Siri "Quantos passos hoje no Pixel Pace" ou "Iniciar acompanhament
 **Preciso de um Apple Watch?**
 Não. O iPhone conta os passos sozinho. Se você usa um Apple Watch, o Saúde junta os dois e o Pixel Pace mostra esse total.
 
-**Troquei de iPhone. Preciso comprar o app de novo?**
-Não. O Pixel Pace é uma compra única. Baixe de novo pelas suas compras na App Store, com a mesma Conta Apple.
+**O Pixel Pace é gratuito? Como funcionam as gorjetas?**
+O Pixel Pace é gratuito, sem anúncios e sem assinatura. Em Ajustes → Apoie o Pixel Pace você pode deixar uma gorjeta única, e qualquer gorjeta libera os ícones alternativos como agradecimento.
+
+**Troquei de iPhone. Como recupero meus ícones?**
+Abra Ajustes → Apoie o Pixel Pace → Restaurar compras, com a mesma Conta Apple.
 
 ## Contato
 

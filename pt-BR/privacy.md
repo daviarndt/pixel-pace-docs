@@ -7,7 +7,7 @@ permalink: /pt-BR/privacy/
 
 [English](../../privacy/)
 
-Última atualização: 20 de dezembro de 2026
+Última atualização: 21 de dezembro de 2026
 
 O Pixel Pace é um contador de passos para iPhone. Esta política explica o que o app lê, o que ele guarda e o que ele nunca faz.
 
@@ -39,6 +39,10 @@ As notificações de conquistas, meta e lembrete são criadas no próprio iPhone
 ## Compartilhamento
 
 Quando você compartilha um relatório ou uma conquista, o Pixel Pace cria uma imagem no iPhone e a entrega à folha de compartilhamento do iOS. Nada é enviado a lugar nenhum, a menos que você escolha um destino.
+
+## Gorjetas
+
+As gorjetas são compras únicas e opcionais, processadas pela Apple na App Store. O Pixel Pace nunca vê seus dados de pagamento. Ele só pergunta à App Store se houve uma gorjeta na sua Conta Apple, para liberar os ícones alternativos.
 
 ## Dados de saúde
 

@@ -7,7 +7,7 @@ permalink: /privacy/
 
 [Português](../pt-BR/privacy/)
 
-Last updated: December 20, 2026
+Last updated: December 21, 2026
 
 Pixel Pace is a step counter for iPhone. This policy explains what the app reads, what it keeps and what it never does.
 
@@ -39,6 +39,10 @@ Badge, goal and reminder notifications are created on your iPhone. No notificati
 ## Sharing
 
 When you share a report or a badge, Pixel Pace creates an image on your iPhone and hands it to the iOS share sheet. Nothing is sent anywhere unless you choose a destination.
+
+## Tips
+
+Tips are optional one-time purchases processed by Apple through the App Store. Pixel Pace never sees your payment details. It only asks the App Store whether a tip was made on your Apple Account, to unlock the alternate app icons.
 
 ## Health data
 

@@ -35,8 +35,11 @@ Yes. Ask Siri "How many steps today in Pixel Pace" or "Start live tracking in Pi
 **Do I need an Apple Watch?**
 No. Your iPhone counts steps on its own. If you wear an Apple Watch, Apple Health combines both and Pixel Pace shows that total.
 
-**I got a new iPhone. Do I need to buy the app again?**
-No. Pixel Pace is a one-time purchase. Download it again from your purchases in the App Store with the same Apple Account.
+**Is Pixel Pace free? How do tips work?**
+Pixel Pace is free, with no ads and no subscription. In Settings → Support Pixel Pace you can leave a one-time tip, and any tip unlocks the alternate app icons as a thank you.
+
+**I got a new iPhone. How do I get my icons back?**
+Open Settings → Support Pixel Pace → Restore purchases while signed in with the same Apple Account.
 
 ## Contact
 
