@@ -43,6 +43,6 @@ Open Settings → Support Pixel Pace → Restore purchases while signed in with 
 
 ## Contact
 
-Write to [support email]. Please include your iPhone model and iOS version.
+Write to [pixelpace.support@gmail.com](mailto:pixelpace.support@gmail.com). Please include your iPhone model and iOS version.
 
 [Privacy policy](../privacy/)

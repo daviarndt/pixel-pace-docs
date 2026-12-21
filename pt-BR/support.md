@@ -43,6 +43,6 @@ Abra Ajustes → Apoie o Pixel Pace → Restaurar compras, com a mesma Conta App
 
 ## Contato
 
-Escreva para [e-mail de suporte]. Se puder, informe o modelo do iPhone e a versão do iOS.
+Escreva para [pixelpace.support@gmail.com](mailto:pixelpace.support@gmail.com). Se puder, informe o modelo do iPhone e a versão do iOS.
 
 [Política de privacidade](../privacy/)

@@ -58,4 +58,4 @@ If this policy changes, the new version will be published at this address with a
 
 ## Contact
 
-Questions about privacy: [support email]
+Questions about privacy: [pixelpace.support@gmail.com](mailto:pixelpace.support@gmail.com)
