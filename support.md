@@ -40,6 +40,6 @@ Yes. Pixel Pace is free, with no ads, no subscription and no purchases. Every fe
 
 ## Contact
 
-Write to [pixelpace.support@gmail.com](mailto:pixelpace.support@gmail.com). Please include your iPhone model and iOS version.
+Write to [arndtlabs.support@gmail.com](mailto:arndtlabs.support@gmail.com). Please include your iPhone model and iOS version.
 
 [Privacy policy](../privacy/)
